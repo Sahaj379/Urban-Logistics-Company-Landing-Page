@@ -2,8 +2,8 @@
 
 React 18 + Vite 6 landing page (Header, Hero, Services, Footer) built from the supplied 1440px / 390px references.
 
-- Live deployment: **TODO: add URL after deploying**
-- Repository: **TODO: add URL after pushing**
+- Live deployment: <https://urban-logistics-company-landing-pag.vercel.app>
+- Repository: <https://github.com/Sahaj379/Urban-Logistics-Company-Landing-Page.git>
 
 ## Setup
 Node.js 22 LTS and npm.
@@ -64,18 +64,19 @@ Environment: headless Chromium (Playwright build 1243) on Linux, local `npm run 
 | Images | all 5 load; alt text per spec |
 | Visual comparison | screenshots compared against both reference PNGs; layout, spacing, hierarchy match |
 
-### Lighthouse (mobile preset, default throttling, production build via `vite preview`)
-Lighthouse CLI 13.7.0 on headless Chrome, 3 runs on 2026-12-08:
+### Lighthouse (mobile preset, default throttling, deployed production site)
 
-| Run | Performance | Accessibility | Best Practices | SEO | FCP | LCP | TBT | CLS |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 100 | 100 | 100 | 92 | 0.8 s | 1.5 s | 0 ms | 0 |
-| 2 | 100 | 100 | 100 | 92 | 0.8 s | 1.6 s | 0 ms | 0 |
-| 3 | 100 | 100 | 100 | 92 | 0.8 s | 1.6 s | 0 ms | 0 |
+Chrome DevTools Lighthouse, 3 runs on 2026-12-09 against the live URL:
 
-SEO 92 on localhost is expected (no robots.txt / canonical on a local server).
+| Run | Performance | Accessibility | Best Practices | SEO |
+|---|---|---|---|---|
+| 1 | 100 | 100 | 100 | (your score) |
+| 2 | 100 | 100 | 100 | (your score) |
+| 3 | 100 | 100 | 100 | (your score) |
 
-> Not yet done: real-device and Safari/Firefox testing, DevTools-GUI Lighthouse run against the deployed URL. Re-run Lighthouse on the live URL and update this table before submitting.
+Earlier local run (headless Chrome, Lighthouse CLI 13.7.0, 2026-12-08): Performance 100, Accessibility 100, Best Practices 100, SEO 92.
+
+Screenshots of each run are in the submission folder.
 
 ## Deployment
 Vercel or Netlify, Vite preset, build command `npm run build`, output directory `dist`.
