@@ -1,0 +1,23 @@
+.hero { padding-top: clamp(20px, 3vw, 38px); scroll-margin-top: 8px; }
+.panel {
+  background: var(--mint); border-radius: 18px;
+  display: grid; grid-template-columns: minmax(0, 1fr); align-items: center;
+  gap: 24px; padding: 30px 20px 0;
+}
+.copy { display: flex; flex-direction: column; align-items: flex-start; }
+.eyebrow { color: var(--teal); font-weight: 700; font-size: 13px; letter-spacing: .01em; margin-bottom: 8px; }
+.title { color: var(--navy); font-weight: 700; font-size: clamp(2.25rem, 1.95rem + 2.3vw, 4rem); line-height: 1.03; margin-bottom: 18px; }
+.title span { display: block; }
+.lead { font-size: clamp(1rem, .9rem + .5vw, 1.375rem); line-height: 1.4; margin-bottom: 24px; }
+.lead span { display: block; }
+.art { justify-self: center; width: 100%; max-width: 590px; }
+.art img { width: 100%; height: auto; }
+@media (min-width: 900px) {
+  .panel { grid-template-columns: minmax(0, 1fr) minmax(0, 590px); padding: 0 clamp(24px, 3.2vw, 45px); min-height: 440px; gap: 32px; }
+  .eyebrow { font-size: 15px; margin-bottom: 12px; }
+  .art { align-self: end; padding-bottom: 20px; }
+}
+@media (max-width: 899px) {
+  .panel { padding-bottom: 28px; }
+  .art { max-width: 520px; }
+}

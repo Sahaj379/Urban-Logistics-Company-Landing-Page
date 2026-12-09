@@ -1,0 +1,5 @@
+0000000000000000000000000000000000000000 b6501501f017d7cfc4d087c5b041d05fb146b219 Sahaj <sahaj@example.com> 1796744693 +0000	commit (initial): chore: add supplied starter, assets and lockfile
+b6501501f017d7cfc4d087c5b041d05fb146b219 ae4b6fdca5bf144618e5e201444594ebad247e83 Sahaj <sahaj@example.com> 1796744693 +0000	commit: feat: add Header, Hero, Services, Footer and Button components
+ae4b6fdca5bf144618e5e201444594ebad247e83 01d6c8791abed61ed6e314b2e017814e182cca50 Sahaj <sahaj@example.com> 1796744693 +0000	commit: style: add CSS modules, global tokens and fluid responsive layout
+01d6c8791abed61ed6e314b2e017814e182cca50 9af7cc073af32a0371e7b7b4a989995ee8455da3 Sahaj <sahaj@example.com> 1796744693 +0000	commit: fix: enable automatic JSX runtime (fixes 'React is not defined' in production build)
+9af7cc073af32a0371e7b7b4a989995ee8455da3 5d7e6b12ad7999403d9a86931b0a8a6d4a935455 Sahaj <sahaj@example.com> 1796744708 +0000	commit: docs: add technical README with test results
