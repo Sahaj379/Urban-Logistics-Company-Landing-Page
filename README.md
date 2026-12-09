@@ -70,9 +70,9 @@ Chrome DevTools Lighthouse, 3 runs on 2026-12-09 against the live URL:
 
 | Run | Performance | Accessibility | Best Practices | SEO |
 |---|---|---|---|---|
-| 1 | 100 | 100 | 100 | (your score) |
-| 2 | 100 | 100 | 100 | (your score) |
-| 3 | 100 | 100 | 100 | (your score) |
+| 1 | 100 | 100 | 100 | 100  |
+| 2 | 100 | 100 | 100 | 100  |
+| 3 | 100 | 100 | 100 | 100  |
 
 Earlier local run (headless Chrome, Lighthouse CLI 13.7.0, 2026-12-08): Performance 100, Accessibility 100, Best Practices 100, SEO 92.
 
